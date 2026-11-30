@@ -2,7 +2,7 @@
 
 A human-in-the-loop machine learning web application that sorts incoming WhatsApp and Instagram DMs for **Libas Lahore** into five operational queues: **Order**, **Price / availability question**, **Delivery status**, **Complaint**, and **Spam**.
 
-- **Live App (Frontend):** https://libas-lahore-triage.vercel.app
+- **Live App (Frontend):** [https://libas-lahore-triage.vercel.app](https://libas-lahore-triage-frontend.vercel.app/)
 - **Live API (Backend):** https://libas-lahore-triage.onrender.com
 - **API Swagger Docs:** https://libas-lahore-triage.onrender.com/docs
 
